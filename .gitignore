@@ -1,0 +1,8 @@
+.env
+.claude-tmp/
+.claude/
+.idea/
+.DS_Store
+tasks/
+CLAUDE.md
+legacy/

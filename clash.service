@@ -1,0 +1,16 @@
+[Unit]
+Description=Liquidsoap cfm-clash
+After=network.target
+
+[Service]
+Type=simple
+User=tiger
+Group=tiger
+WorkingDirectory=/home/tiger/chuntfm-clash
+EnvironmentFile=/home/tiger/chuntfm-clash/.env
+ExecStart=/usr/bin/liquidsoap clash.liq
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
